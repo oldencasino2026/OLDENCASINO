@@ -1,0 +1,71 @@
+
+<!index.html html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OLDENCASINO</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#101522;color:white;
+font-family:Arial;text-align:center;
+}
+header{padding:25px;background:#18243a}
+h1{color:#f5c451}
+.container{
+margin:30px 18px;padding:25px;
+background:#202e45;border-radius:15px;
+}
+input{
+width:100%;padding:14px;margin:10px 0;
+border:0;border-radius:8px;
+}
+button{
+width:100%;padding:14px;margin-top:12px;
+background:#e8b73f;border:0;
+border-radius:8px;font-weight:bold;
+}
+.switch{color:#f5c451;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+<h1>OLDENCASINO</h1>
+<p>Welcome to our website</p>
+</header>
+
+<div class="container" id="register">
+<h2>Create Account</h2>
+<input id="regPhone" placeholder="Mobile Number" type="tel">
+<input id="regPass" placeholder="Password" type="password">
+<button onclick="register()">REGISTER</button>
+<p>Already have account? <span class="switch" onclick="showLogin()">Login</span></p>
+</div>
+
+<div class="container" id="login" style="display:none">
+<h2>Login</h2>
+<input id="logPhone" placeholder="Mobile Number" type="tel">
+<input id="logPass" placeholder="Password" type="password">
+<button onclick="login()">LOGIN</button>
+<p>New user? <span class="switch" onclick="showRegister()">Register</span></p>
+</div>
+
+<script>
+function showLogin(){
+document.getElementById('register').style.display='none';
+document.getElementById('login').style.display='block';
+}
+function showRegister(){
+document.getElementById('login').style.display='none';
+document.getElementById('register').style.display='block';
+}
+function register(){
+alert('Backend server connection is required for real registration.');
+}
+function login(){
+alert('Backend server connection is required for real login.');
+}
+</script>
+</body>
+</html>
